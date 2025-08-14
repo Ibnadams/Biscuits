@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home of Biscuits - The best place for biscuit lovers!">
+    <title> Adams Home of Biscuits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo"> Adams Home of Biscuits</div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+                <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+                <li><a href="#gallery" onclick="scrollToSection('gallery')">Gallery</a></li>
+                <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Home of Biscuits</h1>
+            <p>Where every biscuit tells a story of tradition, quality, and irresistible flavor. Discover our handcrafted collection that brings warmth to every moment.</p>
+            <a href="#gallery" class="cta-button" onclick="scrollToSection('gallery')">Explore Our Collection</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="about">
+            <h2>Our Story</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>At Home of Biscuits, we believe that every bite should be a moment of pure joy. Our journey began with a simple passion for creating the perfect biscuit one that combines traditional recipes with modern techniques.</p>
+                    <p>From our grandmother's secret recipes passed down through generations to innovative flavors that surprise and delight, we craft each biscuit with love, care, and the finest ingredients sourced from local farms.</p>
+                    <p>Whether you're looking for a comforting treat with your morning tea or a special gift for loved ones, our biscuits are baked fresh daily to ensure that perfect crunch and melt-in-your-mouth experience that keeps you coming back for more.</p>
+                </div>
+                <div class="about-image">
+                    <img src="munch.jpg" alt="Artisan baker making biscuits">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <h2>Our Delicious Collection</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Classic Butter Biscuits">
+                <div class="gallery-overlay">
+                    <h3>Classic Butter Biscuits</h3>
+                    <p>Rich, buttery, and perfectly golden – our signature classic that never goes out of style.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Chocolate Chip Biscuits">
+                <div class="gallery-overlay">
+                    <h3>Chocolate Chip Delights</h3>
+                    <p>Loaded with premium chocolate chips for that perfect sweet indulgence.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Assorted Gourmet Biscuits">
+                <div class="gallery-overlay">
+                    <h3>Gourmet Assortment</h3>
+                    <p>A curated selection of our finest biscuits, perfect for gifting or treating yourself.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1595618914357-635dc334a5fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Fresh Baked Biscuits">
+                <div class="gallery-overlay">
+                    <h3>Fresh Daily Bakes</h3>
+                    <p>Warm from the oven, our daily fresh biscuits are irresistibly delicious.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="contact">
+            <h2>Get in Touch</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us how we can help you or share your biscuit experience..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/2348164454174?text=Hello%20Home%20of%20Biscuits!%20I%27m%20interested%20in%20your%20delicious%20biscuits.%20%F0%9F%8D%AA" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat with us on WhatsApp"
+       id="whatsappFloat">
+        &#x1F4AC;
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Home of Biscuits. Made with ❤️ for biscuit lovers everywhere.</p>
+    </footer>
+
+   
+</body>
+<script src="script.js"></script>
+</html>
